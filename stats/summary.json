@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:36:42Z",
+  "generated_at": "2026-12-02T10:33:11Z",
   "repos": {
     "Earnie": {
       "daily": [
@@ -625,6 +625,20 @@
           "clones_unique": 45,
           "views_total": 10,
           "views_unique": 7
+        },
+        {
+          "date": "2026-11-30",
+          "clones_total": 126,
+          "clones_unique": 34,
+          "views_total": 4,
+          "views_unique": 3
+        },
+        {
+          "date": "2026-12-01",
+          "clones_total": 53,
+          "clones_unique": 27,
+          "views_total": 7,
+          "views_unique": 3
         }
       ],
       "since": "2026-09-02"
@@ -784,6 +798,20 @@
           "clones_unique": 6,
           "views_total": 2,
           "views_unique": 2
+        },
+        {
+          "date": "2026-11-30",
+          "clones_total": 0,
+          "clones_unique": 0,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-12-01",
+          "clones_total": 6,
+          "clones_unique": 3,
+          "views_total": 0,
+          "views_unique": 0
         }
       ],
       "since": "2026-11-08"
@@ -1419,6 +1447,20 @@
           "clones_unique": 10,
           "views_total": 0,
           "views_unique": 0
+        },
+        {
+          "date": "2026-11-30",
+          "clones_total": 1,
+          "clones_unique": 1,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-12-01",
+          "clones_total": 1,
+          "clones_unique": 1,
+          "views_total": 1,
+          "views_unique": 1
         }
       ],
       "since": "2026-09-01"
