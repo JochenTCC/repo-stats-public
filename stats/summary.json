@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:33:11Z",
+  "generated_at": "2026-12-03T14:51:52Z",
   "repos": {
     "Earnie": {
       "daily": [
@@ -639,9 +639,119 @@
           "clones_unique": 27,
           "views_total": 7,
           "views_unique": 3
+        },
+        {
+          "date": "2026-12-02",
+          "clones_total": 123,
+          "clones_unique": 49,
+          "views_total": 29,
+          "views_unique": 8
         }
       ],
       "since": "2026-09-02"
+    },
+    "Earnie-TarEd": {
+      "daily": [
+        {
+          "date": "2026-11-19",
+          "clones_total": 16,
+          "clones_unique": 10,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-20",
+          "clones_total": 0,
+          "clones_unique": 0,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-21",
+          "clones_total": 2,
+          "clones_unique": 2,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-22",
+          "clones_total": 9,
+          "clones_unique": 4,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-11-23",
+          "clones_total": 21,
+          "clones_unique": 11,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-24",
+          "clones_total": 12,
+          "clones_unique": 7,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-25",
+          "clones_total": 6,
+          "clones_unique": 6,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-11-26",
+          "clones_total": 2,
+          "clones_unique": 1,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-27",
+          "clones_total": 34,
+          "clones_unique": 16,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-28",
+          "clones_total": 6,
+          "clones_unique": 6,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-11-29",
+          "clones_total": 8,
+          "clones_unique": 6,
+          "views_total": 2,
+          "views_unique": 2
+        },
+        {
+          "date": "2026-11-30",
+          "clones_total": 0,
+          "clones_unique": 0,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-12-01",
+          "clones_total": 6,
+          "clones_unique": 3,
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "date": "2026-12-02",
+          "clones_total": 15,
+          "clones_unique": 10,
+          "views_total": 0,
+          "views_unique": 0
+        }
+      ],
+      "since": "2026-11-19"
     },
     "Edibert": {
       "daily": [
@@ -1459,6 +1569,13 @@
           "date": "2026-12-01",
           "clones_total": 1,
           "clones_unique": 1,
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "date": "2026-12-02",
+          "clones_total": 2,
+          "clones_unique": 2,
           "views_total": 1,
           "views_unique": 1
         }
